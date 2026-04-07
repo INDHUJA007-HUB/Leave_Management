@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Arun Kumar",
+    "email": "headmaster@eduleave.com",
+    "password": "$2b$10$UwB8sCoqPOPrAupFxZxvvOXy4VfdN.PZkZ3rRJXfzOi4ypOXRVav2",
+    "role": "headmaster"
+  },
+  {
+    "name": "Priya Lakshmi",
+    "email": "teacher@eduleave.com",
+    "password": "$2b$10$UwB8sCoqPOPrAupFxZxvvOXy4VfdN.PZkZ3rRJXfzOi4ypOXRVav2",
+    "role": "teacher"
+  },
+  {
+    "name": "Kabir Prasad",
+    "email": "student@eduleave.com",
+    "password": "$2b$10$UwB8sCoqPOPrAupFxZxvvOXy4VfdN.PZkZ3rRJXfzOi4ypOXRVav2",
+    "role": "student"
+  },
+  {
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "$2b$10$4/4hEZxdF.PebJDcH.be7OS1aBaqYhpthS0YI96WBAI4kST0wSdBa",
+    "role": "student"
+  },
+  {
+    "name": "Verified Headmaster",
+    "email": "headmaster_ver@eduleave.com",
+    "password": "$2b$10$9VsShtIDKHGvsH/inwenKeM01.on0A6bBR8jAYp16jRw5piN8Hsui",
+    "role": "headmaster"
+  },
+  {
+    "name": "Indhu",
+    "email": "indhu@gmail.com",
+    "password": "$2b$10$NA7wx/BzG/4hHomtmaIBouCSWlz8eXSJTCd1c/bMt1h5DpYHl2xGi",
+    "role": "student"
+  },
+  {
+    "name": "Final Student",
+    "email": "final@example.com",
+    "password": "$2b$10$i2WspgSNhOTRloJTFi/w6unaIBtYlPNC4QszPobdzZv/25ecQt.pu",
+    "role": "student"
+  },
+  {
+    "name": "Teacher NameTeacher Final TeacherName",
+    "email": "final_teacher@example.com",
+    "password": "$2b$10$YrD7Ue4uIoFsCZMSXPba9OkSWEfGKhWzCjTqcTPWAqD7JnlHf0VOC",
+    "role": "headmaster"
+  },
+  {
+    "name": "Actual Teacher",
+    "email": "actual_teacher@example.com",
+    "password": "$2b$10$B42tBpRO5H6e.0CsHkCyFe9PZW6b05zWqkUlqk07fUjrImy6t4wOu",
+    "role": "teacher"
+  },
+  {
+    "name": "John",
+    "email": "john@gmail.com",
+    "password": "$2b$10$Ppf7Py2eIP1z/HqWTEtskOLqoCskddK.IB2X98PqEas49MLZLFtiu",
+    "role": "teacher"
+  },
+  {
+    "name": "Teacher Test",
+    "email": "teacher_test@eduleave.com",
+    "password": "$2b$10$zyY3UDsX6u49u883zh6xLO9Gap9RgqsSmVxleKFn8Yg9gknHSbn/a",
+    "role": "headmaster"
+  },
+  {
+    "name": "Teacher Final",
+    "email": "teacher_final@eduleave.com",
+    "password": "$2b$10$vDf/7Y7BA.p6dWzfHcNNt.knDOTIoYyjyuCr0StvQsU/CWb6mbcAi",
+    "role": "teacher"
+  },
+  {
+    "name": "jo",
+    "email": "jo@gmail.com",
+    "password": "$2b$10$/XNxxlhts5bFYpvp0Uzy1e9Ev.8PxMc6I4ocXhdNOJuo04oRH.tP2",
+    "role": "headmaster"
+  },
+  {
+    "name": "sri",
+    "email": "sri@gmail.com",
+    "password": "$2b$10$RBgIhYshutOUHrr8O4TcIOgWGi1cnFrUxXe2UXek5Sm8QxvLtb2.6",
+    "role": "student"
+  },
+  {
+    "name": "Sudhi",
+    "email": "Sudhi@gmail.com",
+    "password": "$2b$10$d2SUi3tzqtlMF1uxp9h7oeWkGCcWMWH.qr03rW/S1AuPQboa7Z5tW",
+    "role": "student"
+  },
+  {
+    "name": "Raji",
+    "email": "raji@gmail.com",
+    "password": "$2b$10$X9tGvEcoObxwDRpa8.ZVEOeNo8lw5jxhkGN8ZP4h9bWs0Um.AYTeC",
+    "role": "teacher"
+  },
+  {
+    "name": "New Teacher",
+    "email": "newteacher@eduleave.com",
+    "password": "$2b$10$UwB8sCoqPOPrAupFxZxvvOXy4VfdN.PZkZ3rRJXfzOi4ypOXRVav2",
+    "role": "teacher"
+  },
+  {
+    "name": "Amritha",
+    "email": "amritha@gmail.com",
+    "password": "$2b$10$WLNYYhd9lsf7VBbu96.YuuVo/JwVt6kFe60.5deHmR6hKpPT5V.Pe",
+    "role": "headmaster"
+  },
+  {
+    "name": "Test Teacher",
+    "email": "teacher@test.com",
+    "password": "$2b$10$dj02UHnDJVaws6SC.nZ.Wee1ioX9AK6SXGLlraAoOP5X.t7PvcHrS",
+    "role": "teacher"
+  },
+  {
+    "name": "Test Student",
+    "email": "student@test.com",
+    "password": "$2b$10$GwJIWkAvxFf3Wpy8t5SgVuN3N2XFUOTZJ2tC7K36fQ4ILIVQ9d0IK",
+    "role": "student"
+  },
+  {
+    "name": "Test Headmaster",
+    "email": "headmaster_test@eduleave.com",
+    "password": "$2b$10$o1RMzz3M2uMb5n/blsUJmeNU6LTV81zTFSgfvSeg8kEr5oir7vr9.",
+    "role": "headmaster"
+  },
+  {
+    "name": "sudhi",
+    "email": "sudhi@gmail.com",
+    "password": "$2b$10$/xqRey0oqnMfP3xrGA26BOVSU0KPWUFwZ85CGnDK1MplKojFAYviq",
+    "role": "student"
+  },
+  {
+    "name": "raja",
+    "email": "raja@gmail.com",
+    "password": "$2b$10$GjeowSABAij2mtA2Qp9PwOXLtBUAEgiYNV3AgEEcfSz3vOVKX3lda",
+    "role": "teacher"
+  },
+  {
+    "name": "Verification Teacher",
+    "email": "verification@teacher.local",
+    "password": "$2b$10$0ds5abVGBLU2TiWvJ90VQu9LEsCRvsLnjC3PKOmSG2nbEfz6aAsxu",
+    "role": "teacher"
+  },
+  {
+    "name": "kamala",
+    "email": "kamala@gmail.com",
+    "password": "$2b$10$ZWkEJFVILnEc0zPjc/lIze98w2PnJ4VM1LXH/x07DPkKiaDQVf23u",
+    "role": "student"
+  }
+]

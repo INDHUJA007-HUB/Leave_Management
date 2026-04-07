@@ -1,0 +1,40 @@
+[
+  {
+    "id": "1775556331902",
+    "studentEmail": "sudhi@gmail.com",
+    "studentName": "sudhi",
+    "type": "Medical",
+    "startDate": "2026-04-08",
+    "endDate": "2026-04-09",
+    "reason": "Fever and doctor advised rest for two days.",
+    "description": "Fever and doctor advised rest for two days.",
+    "status": "Rejected",
+    "createdAt": "2026-04-07T10:05:31.902Z",
+    "updatedAt": "2026-04-07T10:08:11.480Z"
+  },
+  {
+    "id": "1775564308859",
+    "studentEmail": "kamala@gmail.com",
+    "studentName": "kamala",
+    "type": "Medical",
+    "startDate": "2026-04-08",
+    "endDate": "2026-04-09",
+    "reason": "Fever and doctor advised rest for two days.",
+    "description": "Fever and doctor advised rest for two days.",
+    "status": "Rejected",
+    "createdAt": "2026-04-07T12:18:28.859Z",
+    "updatedAt": "2026-04-07T12:21:48.928Z"
+  },
+  {
+    "id": "1775564468399",
+    "studentEmail": "kamala@gmail.com",
+    "studentName": "kamala",
+    "type": "Medical",
+    "startDate": "2026-04-08",
+    "endDate": "2026-04-09",
+    "reason": "Fever and doctor advised rest for two days.",
+    "description": "Fever and doctor advised rest for two days.",
+    "status": "Pending",
+    "createdAt": "2026-04-07T12:21:08.399Z"
+  }
+]
